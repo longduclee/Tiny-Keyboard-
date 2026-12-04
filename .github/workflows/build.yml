@@ -16,7 +16,7 @@ jobs:
       - name: Extract and patch source
         run: |
           rm -rf TinyKeyboard
-          unzip -o "*.zip"
+          unzip -o "*4.0.zip"
           sed -i 's/singleLine = true/setSingleLine(true)/g' TinyKeyboard/app/src/main/java/com/tinykeyboard/app/SettingsActivity.kt
 
       - name: Set up JDK 17
